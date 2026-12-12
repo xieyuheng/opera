@@ -8,19 +8,19 @@
     "src"
   ],
   "dependencies": {
-    "@hono/node-server": "2.1.6",
+    "@hono/node-server": "2.1.11",
     "@xieyuheng/cli.ts": "workspace:*",
     "@xieyuheng/fs.ts": "workspace:*",
     "@xieyuheng/std.ts": "workspace:*",
     "@xieyuheng/windbell-api.ts": "workspace:*",
     "@xieyuheng/windbell.ts": "workspace:*",
     "qrcode": "1.5.4",
-    "vite": "8.3.6"
+    "vite": "8.4.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/qrcode": "1.5.6",
-    "oxfmt": "0.77.0",
+    "oxfmt": "0.82.0",
     "typescript": "^7.0.2"
   },
   "bin": {
