@@ -7,7 +7,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "gray-matter": "^4.0.3",
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "vitepress": "^1.6.4",
     "vue": "^3.5.47",
     "wrangler": "^4.173.1"
