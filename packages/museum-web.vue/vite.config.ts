@@ -49,7 +49,7 @@ function watchContentFiles(contentDir: string): Plugin {
 }
 
 export default defineConfig(({ command }) => {
-  const contentDir = path.join(homedir(), "studium")
+  const contentDir = path.join(homedir(), "inner")
 
   return {
     // - when: using __MUSEUM_CONTENT_BASE_URL__, bind it to a script setup variable
@@ -60,7 +60,7 @@ export default defineConfig(({ command }) => {
       __MUSEUM_CONTENT_BASE_URL__: JSON.stringify(
         command === "serve"
           ? "/files/"
-          : "https://studium.xieyuheng.com/",
+          : "https://inner.xieyuheng.com/",
       ),
     },
     server: { host: "localhost" },

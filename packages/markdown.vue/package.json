@@ -24,19 +24,19 @@
     "mdast-util-gfm": "3.1.0",
     "micromark-extension-frontmatter": "2.0.0",
     "micromark-extension-gfm": "3.0.0",
-    "shiki": "4.6.1",
-    "vue": "3.5.47",
+    "shiki": "4.8.2",
+    "vue": "3.5.48",
     "yaml": "2.9.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
     "@types/mdast": "4.0.4",
     "@types/node": "26.6.12",
-    "@vitejs/plugin-vue": "6.1.1",
-    "oxfmt": "0.83.0",
+    "@vitejs/plugin-vue": "6.1.2",
+    "oxfmt": "0.84.0",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.4.4",
-    "vue-tsc": "^3.4.2"
+    "vite": "8.4.5",
+    "vue-tsc": "^3.4.4"
   }
 }

@@ -7,19 +7,19 @@
   "dependencies": {
     "@xieyuheng/common-fonts.css": "workspace:*",
     "@xieyuheng/museum.vue": "workspace:*",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.1",
-    "wrangler": "^4.173.1"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6",
+    "wrangler": "^4.177.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
-    "@vitejs/plugin-vue": "^6.1.1",
-    "oxfmt": "0.83.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "oxfmt": "0.84.0",
     "sirv": "^3.0.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.4",
-    "vue-tsc": "^3.4.2"
+    "vite": "^8.4.5",
+    "vue-tsc": "^3.4.4"
   }
 }
